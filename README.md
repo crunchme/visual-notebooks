@@ -58,6 +58,21 @@ Conversion factors and converted income are CrunchME calculations, not ECB chari
 statistics. ECB material retains its own reuse conditions, including notices for
 paid distribution; CrunchME's content licence does not override them.
 
+### UK-led publications: 2026-11-23-01
+
+This notebook reproduces the 2000–2025 cumulative UK-first-author publication
+comparison from a reviewed list of PubMed IDs retrieved on 23 November 2026.
+It needs no private files or credentials. Its embedded factual list contains no
+article abstracts, full text or author addresses. It recounts all 260 plotted
+points, with saved queries and historical coverage checks. It does not repeat live
+searches or automatically resolve author affiliations. Refreshing the source
+evidence requires a new retrieval and review.
+
+Source: PubMed, US National Library of Medicine. This snapshot may not reflect
+NLM's most current or accurate data. NLM does not endorse or warrant the analysis.
+Author-location checks use PubMed Central and ROR, with GeoNames location
+information. [Full sources and terms](https://crunchme.org/visuals/2026-11-23-01/uk-me-cfs-publications-comparison).
+
 ## Contact
 
 Rory Preston — [rory@crunchme.org](mailto:rory@crunchme.org)
