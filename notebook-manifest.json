@@ -1,6 +1,12 @@
 {
   "schemaVersion": 1,
   "notebooks": [
+    { "visualId": "2026-11-30-01", "path": "notebooks/[2026_11_30_01].ipynb" },
+    { "visualId": "2026-11-30-02", "path": "notebooks/[2026_11_30_02].ipynb" },
+    { "visualId": "2026-11-30-03", "path": "notebooks/[2026_11_30_03].ipynb" },
+    { "visualId": "2026-11-30-04", "path": "notebooks/[2026_11_30_04].ipynb" },
+    { "visualId": "2026-11-30-05", "path": "notebooks/[2026_11_30_05].ipynb" },
+    { "visualId": "2026-11-30-06", "path": "notebooks/[2026_11_30_06].ipynb" },
     { "visualId": "2026-11-23-01", "path": "notebooks/[2026_11_23_01].ipynb" },
     { "visualId": "2024-12-11-01", "path": "notebooks/[2024_12_11_01].ipynb" },
     { "visualId": "2024-12-11-02", "path": "notebooks/[2024_12_11_02].ipynb" },
