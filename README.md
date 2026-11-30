@@ -38,6 +38,17 @@ included in each notebook. The existing UK pilot is unchanged by this release.
 
 ## Contents
 
+### Swiss publication comparison: 2026-11-30-07
+
+The Switzerland extension uses the same frozen global PubMed search population
+and 2000–2025 scope. Its executed notebook recounts all 260 plotted points from
+11,309 factual disease–PMID memberships, including 32 papers mentioning M.E.
+An additional Swiss local-language and historical-institution address review
+applies to every disease. Rules and public source links are recorded in the
+method. Pooled mixed-country addresses remain excluded. No author addresses,
+abstracts or full text are distributed. Global coverage diagnostics are not
+national recall estimates. The earlier six country snapshots are unchanged.
+
 [`notebook-manifest.json`](notebook-manifest.json) maps each published CrunchME visual ID to its
 notebook file. The public repository deliberately excludes notebooks that do not yet underpin a
 published visual.
