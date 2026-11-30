@@ -23,6 +23,19 @@ this is its public notebook release.
   visual or this repository.
 - Data obtained from external sources remains subject to the terms of those sources.
 
+### Six country publication comparisons: 2026-11-30-01 to 2026-11-30-06
+
+These notebooks reproduce the 2000–2025 first-author comparisons for the United States,
+Australia, Germany, Netherlands, Norway and Austria. Each independently recounts all
+260 plotted points from an embedded factual disease–PMID list. No credentials or private
+files are needed. They do not repeat live retrieval or automatically reclassify author
+affiliations. Global search IDs were frozen on 23 November 2026; additional metadata and
+country evidence were reviewed through 30 November. Missing or ambiguous affiliations
+are excluded. Global coverage checks do not measure national recall. Country and disease
+memberships can overlap, so totals must not be added. No article prose or author addresses
+are distributed. Dated NLM attribution, non-endorsement and source-rights notices are
+included in each notebook. The existing UK pilot is unchanged by this release.
+
 ## Contents
 
 [`notebook-manifest.json`](notebook-manifest.json) maps each published CrunchME visual ID to its
