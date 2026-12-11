@@ -38,6 +38,15 @@ included in each notebook. The existing UK pilot is unchanged by this release.
 
 ## Contents
 
+### December country publication comparisons: 2026-12-10-01 to 2026-12-10-08
+
+The eight notebooks cover Canada, Sweden, Finland, France, Spain, Portugal, Italy
+and New Zealand, in that order. Each recounts 260 annual and cumulative values
+from an embedded list of disease and PubMed identifiers for 2000–2025. Country
+means a qualifying first-author affiliation, not every country that contributed
+to the research. The notebooks use the same frozen global search as the November
+series; no credentials or private files are needed to reproduce the chart.
+
 ### Swiss publication comparison: 2026-11-30-07
 
 The Switzerland extension uses the same frozen global PubMed search population
