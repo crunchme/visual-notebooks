@@ -34,7 +34,7 @@ country evidence were reviewed through 30 November. Missing or ambiguous affilia
 are excluded. Global coverage checks do not measure national recall. Country and disease
 memberships can overlap, so totals must not be added. No article prose or author addresses
 are distributed. Dated NLM attribution, non-endorsement and source-rights notices are
-included in each notebook. The existing UK pilot is unchanged by this release.
+included in each notebook. The UK comparison was subsequently reviewed on 1 January 2027.
 
 ## Contents
 
@@ -95,6 +95,8 @@ paid distribution; CrunchME's content licence does not override them.
 
 This notebook reproduces the 2000–2025 cumulative UK-first-author publication
 comparison from a reviewed list of PubMed IDs retrieved on 23 November 2026.
+Revision 2026-11-23-01.02 uses the same worldwide search as the other countries.
+The 1 January 2027 affiliation review identified 984 eligible ME/CFS papers.
 It needs no private files or credentials. Its embedded factual list contains no
 article abstracts, full text or author addresses. It recounts all 260 plotted
 points, with saved queries and historical coverage checks. It does not repeat live
